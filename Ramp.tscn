@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://21s0ks4oddnf"]
+
+[ext_resource type="Script" uid="uid://bph757g8pkcvr" path="res://ramp.gd" id="2_lamue"]
+[ext_resource type="Texture2D" uid="uid://c13614uxnj4h2" path="res://addons/kenney_prototype_textures/purple/texture_01.png" id="2_uq1p1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_w0huv"]
+albedo_texture = ExtResource("2_uq1p1")
+uv1_triplanar = true
+texture_filter = 4
+
+[node name="Ramp" type="Node3D" groups=["buildable"]]
+script = ExtResource("2_lamue")
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="." groups=["buildable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.5)
+use_collision = true
+polygon = PackedVector2Array(0.5, -1.1, -0.5, -0.1, -0.5, 0, 0.5, -1)
+material = SubResource("StandardMaterial3D_w0huv")

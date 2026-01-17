@@ -1,0 +1,7 @@
+# Godot-specific ignores
+.godot/
+*.import
+export_presets.cfg
+# Windows/Mac junk
+.DS_Store
+Thumbs.db

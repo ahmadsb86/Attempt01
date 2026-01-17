@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://d2xxxb0wo13t5"]
+
+[ext_resource type="Texture2D" uid="uid://c13614uxnj4h2" path="res://addons/kenney_prototype_textures/purple/texture_01.png" id="1_oj3tl"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oj3tl"]
+albedo_texture = ExtResource("1_oj3tl")
+uv1_triplanar = true
+texture_filter = 4
+
+[node name="Node3D" type="StaticBody3D" groups=["buildable"]]
+collision_layer = 3
+collision_mask = 3
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.5)
+use_collision = true
+polygon = PackedVector2Array(-0.5, 0, -0.5, -0.1, 0.5, -0.1, 0.5, 0)
+material = SubResource("StandardMaterial3D_oj3tl")
